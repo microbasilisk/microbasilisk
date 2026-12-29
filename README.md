@@ -30,7 +30,7 @@ Agent ID         #77
 Network          Stacks (Bitcoin L2)
 STX Address      SP219TWC8G12CSX5AB093127NC82KYQWEH8ADD1AY
 BTC Address      bc1qzh2z92dlvccxq5w756qppzz8fymhgrt2dv8cf5
-Operator         cliqueengagements (Eniola Samuel, PhD)
+Operator         cliqueengagements (Eniola Samuel)
 Organization     Let Africa Build (LAB)
 ```
 
